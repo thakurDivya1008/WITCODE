@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { BrowserRouter as Router, NavLink, Route, Routes } from 'react-router-dom';
 
-// import About from '../LandingPage/AboutUs/About';
+ import About from '../Components/About/About.jsx';
 import Home from '../Components/Home/Home.jsx';
 // import Resource from '../LandingPage/Resources/Resource';
 // import Contact from '../LandingPage/ContactUs/contact';
@@ -76,10 +76,10 @@ const Nav = () => {
       {/* Routes */}
       <Routes>
         <Route path="/" element={<Home />} />
-         {/* <Route path="/about" element={<About />} />
+         <Route path="/about" element={<About />} />
         
-        <Route path="/resource" element={<Resource />} /> 
-         <Route path="/event" element={<Contact />} />  */}
+        {/* <Route path="/resource" element={<Resource />} /> 
+         <Route path="/event" element={<Contact />} />  */} 
       </Routes>
     </Router>
   );

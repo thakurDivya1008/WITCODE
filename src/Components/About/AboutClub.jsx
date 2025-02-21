@@ -1,4 +1,4 @@
-import ParticleEffect from "../../ParticleEffect.jsx";
+// import ParticleEffect from "../../ParticleEffect.jsx";
 
 import Work from './Work.jsx'
 import Aim from './Aim.jsx'
@@ -15,7 +15,7 @@ const AboutClub = () => {
 
     return (
         <div className="max-w-screen mx-0 my-auto p-2 text-center m-8">
-            <ParticleEffect />
+            {/* <ParticleEffect /> */}
             <div className="text-white relative m-4 md:p-8">
             
                 <div className="mb-4">
