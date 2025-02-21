@@ -1,11 +1,14 @@
-import { useState } from 'react'
 
+
+import Footer from './NavFoot/Footer.jsx'
+import Nav from './NavFoot/Nav.jsx'
 function App() {
 
   return (
-    <>
-      <h1>Welcome to Coding Club</h1>
-    </>
+    <div className='bg-black text-white'>
+     <Nav/>
+     <Footer/>
+    </div>
   )
 }
 
