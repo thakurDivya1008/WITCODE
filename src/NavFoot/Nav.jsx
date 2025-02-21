@@ -32,12 +32,7 @@ const Nav = () => {
             <li className="hover:bg-neutral-50 dark:hover:bg-neutral-800 rounded p-2">
               <NavLink to="/resource" className="hover:text-gray-400">Resource</NavLink>
             </li>
-            {/* <li className="hover:bg-neutral-50 dark:hover:bg-neutral-800 rounded p-2">
-              <NavLink to="/contact" className="hover:text-gray-400">Contact</NavLink>
-            </li> */}
-             <li className="hover:bg-neutral-50 dark:hover:bg-neutral-800 rounded p-2">
-              <NavLink to="/membership" className="hover:text-gray-400">Membership</NavLink>
-            </li>  
+           
           </ul>
 
           {/* Mobile Menu Button */}
@@ -73,12 +68,7 @@ const Nav = () => {
             <li className="p-4 border-b border-gray-600">
               <NavLink to="/resource" className="block" onClick={() => setIsMenuOpen(false)}>Resource</NavLink>
             </li>
-            {/* <li className="p-4 border-b border-gray-600">
-              <NavLink to="/contact" className="block" onClick={() => setIsMenuOpen(false)}>Contact</NavLink>
-            </li> */}
-            <li className="p-4 border-b border-gray-600">
-              <NavLink to="/membership" className="block" onClick={() => setIsMenuOpen(false)}>Membership</NavLink>
-            </li>
+            
           </ul>
         )}
       </nav>
@@ -86,10 +76,10 @@ const Nav = () => {
       {/* Routes */}
       <Routes>
         <Route path="/" element={<Home />} />
-        {/* <Route path="/about" element={<About />} />
+         {/* <Route path="/about" element={<About />} />
         
-        <Route path="/resource" element={<Resource />} /> */}
-        {/* <Route path="/contact" element={<Contact />} /> */}
+        <Route path="/resource" element={<Resource />} /> 
+         <Route path="/event" element={<Contact />} />  */}
       </Routes>
     </Router>
   );
