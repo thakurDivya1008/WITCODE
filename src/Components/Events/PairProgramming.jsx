@@ -1,10 +1,10 @@
 import { HoverEffect } from "./ImageEffect";
-import pair1 from './Pictures/pair1.jpeg'
-import pair2 from './Pictures/pair2.jpeg'
-import pair3 from './Pictures/pair3.jpeg'
-import pair4 from './Pictures/pair4.jpeg'
-import pair5 from './Pictures/pair5.jpeg'
-import pair6 from './Pictures/pair6.jpeg'
+import pair1 from './pictures/pair1.jpeg'
+import pair2 from './pictures/pair2.jpeg'
+import pair3 from './pictures/pair3.jpeg'
+import pair4 from './pictures/pair4.jpeg'
+import pair5 from './pictures/pair5.jpeg'
+import pair6 from './pictures/pair6.jpeg'
 
 export function CardHoverEffectDemo() {
   return (
