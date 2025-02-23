@@ -1,8 +1,8 @@
 "use client";
 import React from "react";
 import { ContainerScroll } from "./ContainerScroll";
-import WitCode from "../../../../../WitCode.png";
-import WitLogo from "../../../../../WitLogo.jpg";
+import WitCode from "../assests/WitCode.png";
+import WitLogo from "../assests/witLogo.jpg";
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 
