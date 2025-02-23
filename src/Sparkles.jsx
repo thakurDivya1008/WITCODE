@@ -2,7 +2,7 @@
 import React, { useEffect, useState, useId } from "react";
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
-import { cn } from "../../../../utils.js";
+import { cn } from "../utils.js";
 import { motion, useAnimation } from "framer-motion";
 
 export const SparklesCore = (props) => {
@@ -95,3 +95,4 @@ export const SparklesCore = (props) => {
     </motion.div>
   );
 };
+export default SparklesCore;

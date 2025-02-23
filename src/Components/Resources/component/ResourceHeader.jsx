@@ -1,11 +1,11 @@
 "use client";
 import React from "react";
 
-import { SparklesCore } from "./Sparkles.jsx";
+import { SparklesCore } from "../../../Sparkles.jsx";
 
 export default function SparklesPreview() {
   return (
-    <div className="h-70% w-full bg-black flex flex-col items-center  overflow-hidden rounded-md pt-4">
+    <div className="h-70% w-full bg-black flex flex-col items-center  overflow-hidden  pt-20">
       <h1 className="md:text-5xl text-5xl lg:text-7xl font-bold text-center text-white relative ">
         Resources
       </h1>

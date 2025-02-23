@@ -55,7 +55,7 @@ function Chatbot({onClose}) {
   }
 
   return (
-    <div className="fixed  bg-black  flex items-center justify-center inset-0 bg-opacity-30 backdrop-blur-sm">
+    <div className="fixed flex items-center justify-center inset-0 bg-opacity-30 backdrop-blur-sm z-50">
       
       
       <div className="h-full max-w-4xl mx-auto flex flex-col p-3 bg-black-100">
@@ -118,7 +118,20 @@ function Chatbot({onClose}) {
                       ? 'bg-green-500 text-white rounded-br-none'
                       : 'bg-gray-100 text-gray-800 rounded-bl-none'
                   }`}>
-                    <ReactMarkdown className="overflow-auto hide-scrollbar">{chat.content}</ReactMarkdown>
+                    <div className="overflow-auto hide-scrollbar">
+                    <ReactMarkdown 
+                      components={{
+    p: ({ node, ...props }) => <p {...props} />,
+                       }} >{chat.content}</ReactMarkdown> 
+                    </div>
+                     
+                    {/* <ReactMarkdown className="overflow-auto hide-scrollbar"
+  components={{
+    p: ({ node, ...props }) => <p className="markdown-style" {...props} />,
+  }} */}
+
+  {/* {chat.content}
+</ReactMarkdown> */}
                   </div>
                 </div>
               ))}

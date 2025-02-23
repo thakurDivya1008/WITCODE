@@ -449,8 +449,8 @@ function DropDown() {
                             </motion.p>
                             <motion.button
                                 layoutId={`button-${active.title}-${id}`}
-                                href={active.ctaLink}
-                                className="text-sm font-bold bg-transparent text-red-800 text-xl">
+                                href={active.YoutubeLink}
+                                className=" font-bold bg-transparent text-red-800 text-xl">
                                 
                                 {<RiYoutubeFill />}
                             </motion.button>
@@ -460,7 +460,7 @@ function DropDown() {
                             <motion.a
                             layoutId={`button-${active.title}-${id}`}
                             onClick={() => setActive(null)}
-                            className="text-sm font-bold bg-transparent text-white text-xl cursor-pointer">
+                            className="text-sm font-bold bg-transparent text-white cursor-pointer">
                             {<RiCloseFill />}
                             </motion.a>
                         </div>

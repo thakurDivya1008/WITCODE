@@ -1,11 +1,17 @@
 "use client";
 import React from "react";
 import { ContainerScroll } from "./ContainerScroll";
+import WitCode from "../../../../../WitCode.png";
+import WitLogo from "../../../../../WitLogo.jpg";
+import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 
 
 export function HeroScrollDemo() {
+  const navigate = useNavigate();
   return (
+    
     <div className="flex flex-col overflow-hidden p-0 m-0">
       
       <ContainerScroll
@@ -28,10 +34,49 @@ export function HeroScrollDemo() {
       <div>
         
       </div>
+      <div className="flex justify-center min-h-screen bg-black text-white pt-4 overflow-hidden">
+      <div className="text-center">
+        {/* Images */}
+        <div className="flex justify-center space-x-4">
+          <img
+            src={WitCode}
+            alt="WitCode Logo"
+            className="w-24 h-24 rounded-lg"
+          />
+          <img
+            src={WitLogo}
+            alt="WIT Logo"
+            className="w-24 h-24 rounded-lg"
+          />
+        </div>
 
+        {/* Subheading */}
+        <h2 className="mt-4 text-xl font-semibold text-green-500">
+          Welcome to WITCODE
+        </h2>
+
+        {/* Paragraph */}
+        <p className="mt-2 text-white pb-4">
+        The WITCODE of Dr. A. P. J. Abdul Kalam Women's Institute of Technology, Darbhanga is a student-led initiative dedicated to fostering a strong coding culture. We provide guidance, resources, and a collaborative environment for students to enhance their skills in Data Structures & Algorithms (DSA), Development, and Competitive Programming. Through workshops, coding sessions, and real-world projects, we empower students to innovate and excel. Our diverse community, including beginners, experienced coders, and faculty mentors, promotes continuous learning and growth. 
+        </p>
+
+        {/* Button */}
+
+        <Link to="/about" className="active">
+        <button onClick={()=> 
+          navigate("/about")
+        } className="px-4 py-2 backdrop-blur-sm border bg-emerald-300/10 border-emerald-300/20 text-white mx-auto text-center rounded-full">
+        <span className="bg-transparent"> Know more about us →</span>
+          <div className="absolute inset-x-0 h-px -bottom-px bg-gradient-to-r w-3/4 mx-auto from-transparent via-emerald-500 to-transparent" />
+          </button></Link>
+        
+      </div>
+    </div>
       
        
       </ContainerScroll>
+
+      
       
     </div>
   );

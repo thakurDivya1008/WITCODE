@@ -6,6 +6,8 @@ import clg2 from "../assests/clg2.jpg";
 import clg3 from "../assests/clg3.jpg";
 import clg4 from "../assests/clg4.jpg";
 import clg5 from "../assests/clg5.jpg";
+import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 
 export function EventSlider() {
@@ -35,10 +37,15 @@ export function EventSlider() {
         <motion.p className="font-bold text-xl md:text-6xl text-center bg-clip-text text-transparent bg-gradient-to-b from-neutral-50 to-neutral-400 py-4">
         Unleashing Innovation Through <br /> Memorable Moments.
         </motion.p>
-        <button className="px-4 py-2 backdrop-blur-sm border bg-emerald-300/10 border-emerald-500/20 text-white mx-auto text-center rounded-full">
-        <span className="bg-transparent">Events Page →</span>
-          <div className="absolute inset-x-0 h-px -bottom-px bg-gradient-to-r w-3/4 mx-auto from-transparent via-emerald-500 to-transparent" />
-        </button>
+       
+
+        <Link to="/event" className="active">
+                <button onClick={()=> 
+                  navigate("/event")
+                } className="px-4 py-2 backdrop-blur-sm border bg-emerald-300/10 border-emerald-300/20 text-white mx-auto text-center rounded-full">
+                <span className="bg-transparent"> Event Page →</span>
+                  <div className="absolute inset-x-0 h-px -bottom-px bg-gradient-to-r w-3/4 mx-auto from-transparent via-emerald-500 to-transparent" />
+                  </button></Link>
       </motion.div>
     </ImagesSlider>
   );
