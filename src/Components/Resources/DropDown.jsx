@@ -58,31 +58,31 @@ const content = [
             {
                 title: "Tree",
                 desc: "A set data structure is defined as a data structure that stores a collection of distinct elements. It is a fundamental Data Structure that is used to store and manipulate a group of objects, where each object is unique. The Signature property of the set is that it doesn’t allow duplicate elements.",
-                articleLink: "https://www.geeksforgeeks.org/introduction-to-set-data-structure/?ref=header_ind",
+                articleLink: "https://www.geeksforgeeks.org/introduction-to-tree-data-structure/?ref=header_ind",
                 YoutubeLink: "https://www.youtube.com/playlist?list=PLkjdNRgDmcc0Pom5erUBU4ZayeU9AyRRu",
             },
             {
                 title: "Heap",
                 desc: "A set data structure is defined as a data structure that stores a collection of distinct elements. It is a fundamental Data Structure that is used to store and manipulate a group of objects, where each object is unique. The Signature property of the set is that it doesn’t allow duplicate elements.",
-                articleLink: "https://www.geeksforgeeks.org/introduction-to-set-data-structure/?ref=header_ind",
+                articleLink: "https://www.geeksforgeeks.org/introduction-to-heap/?ref=gcse_ind",
                 YoutubeLink: "https://www.youtube.com/playlist?list=PLWlla5Y-1FqyOqTat11CmcQp1nl079d0W",
             },
             {
                 title: "Dynamic Programming",
                 desc: "A set data structure is defined as a data structure that stores a collection of distinct elements. It is a fundamental Data Structure that is used to store and manipulate a group of objects, where each object is unique. The Signature property of the set is that it doesn’t allow duplicate elements.",
-                articleLink: "https://www.geeksforgeeks.org/introduction-to-set-data-structure/?ref=header_ind",
+                articleLink: "https://www.geeksforgeeks.org/introduction-to-dynamic-programming-data-structures-and-algorithm-tutorials/",
                 YoutubeLink: "https://www.youtube.com/playlist?list=PLgUwDviBIf0qUlt5H_kiKYaNSqJ81PMMY",
             },
             {
                 title: "Graph",
                 desc: "A set data structure is defined as a data structure that stores a collection of distinct elements. It is a fundamental Data Structure that is used to store and manipulate a group of objects, where each object is unique. The Signature property of the set is that it doesn’t allow duplicate elements.",
-                articleLink: "https://www.geeksforgeeks.org/introduction-to-set-data-structure/?ref=header_ind",
+                articleLink: "https://www.geeksforgeeks.org/introduction-to-graphs-data-structure-and-algorithm-tutorials/?ref=header_ind",
                 YoutubeLink: "https://www.youtube.com/playlist?list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn",
             },
             {
                 title: "Trie",
                 desc: "A set data structure is defined as a data structure that stores a collection of distinct elements. It is a fundamental Data Structure that is used to store and manipulate a group of objects, where each object is unique. The Signature property of the set is that it doesn’t allow duplicate elements.",
-                articleLink: "https://www.geeksforgeeks.org/introduction-to-set-data-structure/?ref=header_ind",
+                articleLink: "https://www.geeksforgeeks.org/introduction-to-trie-data-structure-and-algorithm-tutorials/?ref=lbp",
                 YoutubeLink: "https://www.youtube.com/playlist?list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp",
             },
         ],
@@ -442,18 +442,30 @@ function DropDown() {
                                 className="font-bold text-neutral-700 dark:text-neutral-200 text-5xl">
                                 {active.title}
                             </motion.h3>
+                            
                             <motion.p
                                 layoutId={`description-${active.description}-${id}`}
                                 className="text-neutral-600 dark:text-neutral-400 m-8">
-                                {active.desc} 
+                                {active.desc} <br />
+                                <motion.a
+                                    layoutId={`description-${active.articleLink}-${id}`}
+                                    href={active.articleLink}
+                                    target="_blank"
+                                    className="text-green-600 dark:text-green-400 m-8"
+                                >                               
+                                    Learn more.......
+
+                                </motion.a>
                             </motion.p>
-                            <motion.button
-                                layoutId={`button-${active.title}-${id}`}
-                                href={active.ctaLink}
-                                className="text-sm font-bold bg-transparent text-red-800 text-xl">
+                            
+                            <motion.a
+                                layoutId={`button-${active.YoutubeLink}-${id}`}
+                                href={active.YoutubeLink}
+                                target="_blank"
+                                className="text-sm font-bold bg-transparent text-red-800 text-xl flex items-center justify-center">
                                 
                                 {<RiYoutubeFill />}
-                            </motion.button>
+                            </motion.a>
                             </div>
                             
 

@@ -6,32 +6,42 @@ import {
   RiArrowRightCircleFill,
 } from "@remixicon/react";
 import {motion} from 'framer-motion'
-import img1 from "./pictures/contest.jpeg";
-import img2 from "./pictures/community.jpeg";
+import amrita from './pictures/amrita.jpeg'
+import anjali from './pictures/Anjali.jpeg'
+import avni from './pictures/Avni.jpeg'
+import divya from './pictures/Divya.jpeg'
+import jaya from './pictures/jaya.jpeg'
+import kanchan from './pictures/kanchan.jpeg'
+import kanika from './pictures/kanika.jpeg'
+import payal from './pictures/payal.jpeg'
+import prachi from './pictures/prachi.jpeg'
+import priya from './pictures/priya.jpeg'
+import pushpa from './pictures/pushpa.jpeg'
+import rimjhim from './pictures/rimjhim.jpeg'
+import rupa from './pictures/rupa.jpeg'
+import saniya from './pictures/saniya.jpeg'
+import shagun from './pictures/shagun.jpeg'
+import shiva from './pictures/shiva.jpeg'
+import shruti from './pictures/shruti.jpeg'
+import supriya from './pictures/sneha.jpeg'
+// import akanksha from './pictures/Avni.jpeg'
+
 
 
 const Information = [
   {
-    name: "Swati Suman",
+    name: "Divya Kumari",
     designation: "Software developer",
     description: "",
-    image: img1,
+    image: divya,
     gitLink: "",
     linkedinLink: "",
   },
   {
-      name: "Payal Kumari",
-      designation: "Software developer",
-      description: "",
-      image: img1,
-      gitLink: "",
-      linkedinLink: "",
-  },
-  {
-    name: "Divya Kumari",
+    name: "Payal Kumari",
     designation: "Software developer",
     description: "",
-    image: img1,
+    image: payal,
     gitLink: "",
     linkedinLink: "",
   },
@@ -39,7 +49,48 @@ const Information = [
     name: "Akanksha Kumari",
     designation: "Software developer",
     description: "",
-    image: img2,
+    image: akanksha,
+    gitLink: "",
+    linkedinLink: "",
+  },
+  
+  {
+    name: "Anjali Kumari",
+    designation: "Software developer",
+    description: "",
+    image: anjali,
+    gitLink: "",
+    linkedinLink: "",
+  },
+  {
+    name: "Kanchan Kumari",
+    designation: "Software developer",
+    description: "",
+    image: kanchan,
+    gitLink: "",
+    linkedinLink: "",
+  },
+  {
+    name: "Sania Khan",
+    designation: "Software developer",
+    description: "",
+    image: sania,
+    gitLink: "",
+    linkedinLink: "",
+  },
+  {
+    name: "Ankita Kumari",
+    designation: "Software developer",
+    description: "",
+    image: ankita,
+    gitLink: "",
+    linkedinLink: "",
+  },
+  {
+    name: "Swati Suman",
+    designation: "Software developer",
+    description: "",
+    image: img1,
     gitLink: "",
     linkedinLink: "",
   },
@@ -60,26 +111,42 @@ const Information = [
     linkedinLink: "",
   },
   {
-    name: "Anjali Kumari",
+    name: "Rimjhim Kumari",
     designation: "Software developer",
     description: "",
-    image: img1,
+    image: rimjhim,
     gitLink: "",
     linkedinLink: "",
   },
   {
-    name: "Kanchan Kumari",
+    name: "Shruti Riya",
     designation: "Software developer",
     description: "",
-    image: img2,
+    image: shruti,
     gitLink: "",
     linkedinLink: "",
   },
   {
-    name: "Sania Khan",
+    name: "Pushpa Rani",
     designation: "Software developer",
     description: "",
-    image: img1,
+    image: pushpa,
+    gitLink: "",
+    linkedinLink: "",
+  },
+  {
+    name: "Kanika Kumari",
+    designation: "Software developer",
+    description: "",
+    image: kanika,
+    gitLink: "",
+    linkedinLink: "",
+  },
+  {
+    name: "Jaya Kumari",
+    designation: "Software developer",
+    description: "",
+    image: jaya,
     gitLink: "",
     linkedinLink: "",
   },
