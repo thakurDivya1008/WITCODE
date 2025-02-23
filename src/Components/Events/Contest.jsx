@@ -1,7 +1,7 @@
 import { HoverEffect } from "./ImageEffect";
-import contest1 from './Pictures/contest1.jpeg'
-import contest2 from './Pictures/contest2.jpeg'
-import contest3 from './Pictures/contest3.jpeg'
+import contest1 from './pictures/contest1.jpeg'
+import contest2 from './pictures/contest2.jpeg'
+import contest3 from './pictures/contest3.jpeg'
  
 export function CardHoverEffectDemo() {
   return (
