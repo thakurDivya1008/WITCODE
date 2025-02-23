@@ -1,7 +1,7 @@
 import AboutClub from './AboutClub.jsx'
 function About() {
     return ( 
-        <div>
+        <div className='pt-4'>
             <AboutClub />
         </div>
      );

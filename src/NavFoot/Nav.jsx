@@ -4,7 +4,9 @@ import { BrowserRouter as Router, NavLink, Route, Routes } from 'react-router-do
 
  import About from '../Components/About/About.jsx';
 import Home from '../Components/Home/Home.jsx';
-// import Resource from '../LandingPage/Resources/Resource';
+ import Resource from '../Components/Resources/Resource';
+ import Event from '../Components/Events/Event.jsx';
+ 
 // import Contact from '../LandingPage/ContactUs/contact';
 
 const Nav = () => {
@@ -13,10 +15,10 @@ const Nav = () => {
   return (
     <Router>
       {/* Navbar Section */}
-      <nav className="bg-black text-white p-4 sticky top-0 z-50">
+      <nav className="bg-black text-white p-4  top-0 z-50 fixed w-full">
         <div className="flex justify-between items-center max-w-7xl mx-auto">
           {/* Logo */}
-          <div className="text-2xl font-bold cursor-pointer">WITCODE</div>
+          <div className="text-2xl font-bold cursor-pointer">WITCode</div>
 
           {/* Desktop Menu */}
           <ul className="hidden md:flex space-x-6">
@@ -27,7 +29,7 @@ const Nav = () => {
               <NavLink to="/about" className="hover:text-gray-400">About</NavLink>
             </li>
             <li className="hover:bg-neutral-50 dark:hover:bg-neutral-800 rounded p-2">
-              <NavLink to="/events" className="hover:text-gray-400">Events</NavLink>
+              <NavLink to="/event" className="hover:text-gray-400">Events</NavLink>
             </li>
             <li className="hover:bg-neutral-50 dark:hover:bg-neutral-800 rounded p-2">
               <NavLink to="/resource" className="hover:text-gray-400">Resource</NavLink>
@@ -55,7 +57,7 @@ const Nav = () => {
 
         {/* Mobile Dropdown Menu */}
         {isMenuOpen && (
-          <ul className="md:hidden flex flex-col bg-black text-white w-full absolute top-16 left-0 right-0 shadow-lg">
+          <ul className="md:hidden flex flex-col bg-black text-white w-full absolute top-16 left-0 right-0 shadow-lg z-50">
             <li className="p-4 border-b border-gray-600">
               <NavLink to="/" className="block" onClick={() => setIsMenuOpen(false)}>Home</NavLink>
             </li>
@@ -63,7 +65,7 @@ const Nav = () => {
               <NavLink to="/about" className="block" onClick={() => setIsMenuOpen(false)}>About</NavLink>
             </li>
             <li className="p-4 border-b border-gray-600">
-              <NavLink to="/events" className="block" onClick={() => setIsMenuOpen(false)}>Events</NavLink>
+              <NavLink to="/event" className="block" onClick={() => setIsMenuOpen(false)}>Events</NavLink>
             </li>
             <li className="p-4 border-b border-gray-600">
               <NavLink to="/resource" className="block" onClick={() => setIsMenuOpen(false)}>Resource</NavLink>
@@ -78,8 +80,8 @@ const Nav = () => {
         <Route path="/" element={<Home />} />
          <Route path="/about" element={<About />} />
         
-        {/* <Route path="/resource" element={<Resource />} /> 
-         <Route path="/event" element={<Contact />} />  */} 
+         <Route path="/resource" element={<Resource />} /> 
+          <Route path="/event" element={<Event />} />   
       </Routes>
     </Router>
   );

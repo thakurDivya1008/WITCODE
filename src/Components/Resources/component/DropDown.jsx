@@ -472,7 +472,7 @@ function DropDown() {
                             <motion.a
                             layoutId={`button-${active.title}-${id}`}
                             onClick={() => setActive(null)}
-                            className="text-sm font-bold bg-transparent text-white text-xl cursor-pointer">
+                            className="text-sm font-bold bg-transparent text-white cursor-pointer">
                             {<RiCloseFill />}
                             </motion.a>
                         </div>

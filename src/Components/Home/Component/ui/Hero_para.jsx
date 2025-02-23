@@ -83,7 +83,7 @@ export const products = [
       // "https://aceternity.com/images/products/thumbnails/new/smartbridge.png",
   },
   {
-    title: "Hello",
+    title: "Code Fearlessly",
     // link: "https://renderwork.studio",
     thumbnail:img11,
       // "https://aceternity.com/images/products/thumbnails/new/renderwork.png",
