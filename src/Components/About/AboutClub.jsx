@@ -43,7 +43,7 @@ const AboutClub = () => {
 
                     <Work image={community} heading={"Developing a community"} paragraph={"Build, collaborate and create with our coding community! Join our club to connect with fellow coders, share knowledge and learn from each other. Let's code, create and inspire together."} join={"Join a Community"}/>
                 </div>
-                <ClubMember />
+                {/* <ClubMember /> */}
                
             </div>
         </div>
