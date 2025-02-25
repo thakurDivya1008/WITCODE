@@ -7,7 +7,7 @@ import hack from './pictures/hackathons.jpeg'
 import discussion from './pictures/discussion.jpeg'
 import community from './pictures/community.jpeg'
 import sessions from './pictures/sessions.jpeg'
-import ClubMember from "./ClubMember.jsx";
+// import ClubMember from "./ClubMember.jsx";
 import { RevealTag } from "./RevealTag.jsx";
 
 
